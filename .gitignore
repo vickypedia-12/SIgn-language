@@ -1,0 +1,5 @@
+myenv/
+hist
+__pycache__/
+*.py[cod]
+gesture_db.db
